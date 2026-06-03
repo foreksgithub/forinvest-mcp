@@ -34,7 +34,7 @@ Whether you're analyzing a single stock, screening the entire BIST universe, or 
 ### forinvest
 
 **Connection:** Streamable HTTP at `https://mcp.forinvest.com/mcp`  
-**Authorization:** OAuth 2.0 with PKCE — users log in with their ForInvest (Foreks Pass) credentials
+**Authorization:** OAuth 2.0 with PKCE — users log in with their ForInvest credentials
 
 ## Best Practices
 
@@ -259,7 +259,7 @@ dividendChamps({})
 
 ## Configuration
 
-**Authentication Required**: ForInvest (Foreks Pass) account credentials
+**Authentication Required**: ForInvest account credentials
 
 **Setup Steps:**
 
@@ -340,7 +340,6 @@ dividendChamps({})
 
 - [ForInvest Website](https://forinvest.com)
 - [MCP Server Documentation](https://mcp.forinvest.com/docs.html)
-- [Foreks Pass (Authentication)](https://pass.foreks.com)
 - [BIST (Borsa İstanbul)](https://www.borsaistanbul.com)
 - [MCP Endpoint](https://mcp.forinvest.com/mcp)
 

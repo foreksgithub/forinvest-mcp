@@ -31,7 +31,7 @@ kiro-power/
 ## Prerequisites
 
 - Active ForInvest account with data subscription at [forinvest.com](https://forinvest.com)
-- Authentication is handled via OAuth 2.0 (PKCE) — users log in with their Foreks Pass credentials
+- Authentication is handled via OAuth 2.0 (PKCE) — users log in with their credentials
 
 ## Authentication Flow
 
@@ -58,4 +58,4 @@ kiro-power/
 
 ## License
 
-Proprietary — ForInvest / Foreks Bilgi İşlem A.Ş.
+Proprietary — © ForInvest Yazılım ve Teknoloji Hizmetleri A.Ş. 
